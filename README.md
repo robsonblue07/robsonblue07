@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Robson 👋
 
-<!--
-**robsonblue07/robsonblue07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer & Software Developer**
 
-Here are some ideas to get you started:
+I specialize in building intelligent systems, autonomous agents, and scalable cloud infrastructure. My focus is on bridging the gap between advanced LLM orchestration and real-world software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Skills
+* **AI & Machine Learning:** LangGraph, LangChain, OpenAI APIs, Agentic Workflows.
+* **Programming & Tools:** Python, Git, Pytest.
+* **Focus Areas:** Human-in-the-Loop (HITL) systems, AI observability, and self-healing code architectures.
+
+### 🚀 Featured Project
+* [**Self-Healing AI Code Engineer**](https://github.com/robsonblue07/self-healing-engineer) - An autonomous LangGraph agent that detects bugs, rewrites Python code via Tool Calling, and executes test validations in a continuous self-reflection loop.
+
+### 📫 How to reach me
+* **LinkedIn:** www.linkedin.com/in/robson-schubert-a63702403
+* **Email:** robsonblue07@gmail.com
