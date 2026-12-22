@@ -1,17 +1,28 @@
-# Hi there, I'm Robson 👋
+# Robson Schubert
 
-**AI Engineer & Software Developer**
+**Founder & Principal AI Security Engineer — 34 Core Schubert**
 
-I specialize in building intelligent systems, autonomous agents, and scalable cloud infrastructure. My focus is on bridging the gap between advanced LLM orchestration and real-world software engineering.
+I engineer fail-closed execution control planes, adversarial evaluation gates, and multi-tenant data isolation systems for autonomous AI agents and Model Context Protocol (MCP) infrastructure.
 
-### 🛠️ Tech Stack & Skills
-* **AI & Machine Learning:** LangGraph, LangChain, OpenAI APIs, Agentic Workflows.
-* **Programming & Tools:** Python, Git, Pytest.
-* **Focus Areas:** Human-in-the-Loop (HITL) systems, AI observability, and self-healing code architectures.
+## Core Engineering & Security Focus
 
-### 🚀 Featured Project
-* [**Self-Healing AI Code Engineer**](https://github.com/robsonblue07/self-healing-engineer) - An autonomous LangGraph agent that detects bugs, rewrites Python code via Tool Calling, and executes test validations in a continuous self-reflection loop.
+- **Deterministic Execution Authority:** Separating model reasoning from external side effects via isolated MCP/HTTP control planes, tool pinning, post-DNS SSRF defenses, and explicit `UNKNOWN` state handling.
+- **Formal & Cryptographic Verification:** Rust (`#![forbid(unsafe_code)]`, Kani model checking), canonical serialization (RFC 8785), Ed25519 receipts, RFC 6962 Merkle proofs, and zero-I/O offline audit verifiers.
+- **Multi-Tenant Data Isolation:** PostgreSQL 16 `FORCE ROW LEVEL SECURITY` (`NOBYPASSRLS` least-privilege roles), transactional idempotency, and deterministic PII/PAN redaction.
 
-### 📫 How to reach me
-* **LinkedIn:** www.linkedin.com/in/robson-schubert-a63702403
-* **Email:** robsonblue07@gmail.com
+## Public Specifications & Reference Architectures
+
+- **[sentinel-open-spec](https://github.com/robsonblue07/sentinel-open-spec)** — Apache-2.0 specification for canonical agent action receipts, STRIDE threat models, test vectors, and offline verification CLI.
+- **[stripe-webhook-reliability-lab](https://github.com/robsonblue07/stripe-webhook-reliability-lab)** — Raw-body HMAC-SHA256 verification, replay guard, atomic transactional idempotency, monotonic state transitions, and fail-closed DLQ (18 Pytest checks).
+- **[postgres-idempotent-etl-rls-lab](https://github.com/robsonblue07/postgres-idempotent-etl-rls-lab)** — Idempotent Python-to-PostgreSQL 16 pipeline enforcing `FORCE ROW LEVEL SECURITY` under restricted application roles (14 Pytest checks).
+- **[b2b-invoice-pdf-extraction-lab](https://github.com/robsonblue07/b2b-invoice-pdf-extraction-lab)** — Deterministic multi-layout B2B PDF parser with strict `Decimal` financial reconciliation and fail-closed quarantine reporting (16 Pytest checks).
+
+## Stack
+
+`Rust` · `Python` · `PostgreSQL 16 (FORCE RLS)` · `Kani` · `MCP` · `OPA / Rego` · `FastAPI` · `Pydantic v2` · `LangGraph` · `Docker`
+
+## Engineering Practice
+
+- **Base:** Rio de Janeiro, Brazil (UTC-3 · US Eastern aligned)
+- **Focus:** Fixed-scope Agentic & MCP Security Assessments (OWASP Agentic Top 10 / MITRE ATLAS), fail-closed execution control planes, and CI/CD security regression suites.
+- **LinkedIn:** [linkedin.com/in/robson-schubert-a63702403](https://www.linkedin.com/in/robson-schubert-a63702403)
