@@ -25,4 +25,3 @@ I engineer fail-closed execution control planes, adversarial evaluation gates, a
 
 - **Base:** Rio de Janeiro, Brazil (UTC-3 · US Eastern aligned)
 - **Focus:** Fixed-scope Agentic & MCP Security Assessments (OWASP Agentic Top 10 / MITRE ATLAS), fail-closed execution control planes, and CI/CD security regression suites.
-- **LinkedIn:** [linkedin.com/in/robson-schubert-a63702403](https://www.linkedin.com/in/robson-schubert-a63702403)
