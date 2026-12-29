@@ -12,6 +12,7 @@ I engineer fail-closed execution control planes, adversarial evaluation gates, a
 
 ## Public Specifications & Reference Architectures
 
+- [**aegis-verifier**](https://github.com/robsonblue07/aegis-verifier) — Standalone Apache-2.0 offline cryptographic verifier in Rust (`#![forbid(unsafe_code)]`) for AEGIS execution receipts: Ed25519, hybrid `Ed25519 + ML-DSA-65` (NIST FIPS 204), and RFC 6962 salted Merkle field blinding (137 tests, zero-I/O).
 - **[sentinel-open-spec](https://github.com/robsonblue07/sentinel-open-spec)** — Apache-2.0 specification for canonical agent action receipts, STRIDE threat models, test vectors, and offline verification CLI.
 - **[stripe-webhook-reliability-lab](https://github.com/robsonblue07/stripe-webhook-reliability-lab)** — Raw-body HMAC-SHA256 verification, replay guard, atomic transactional idempotency, monotonic state transitions, and fail-closed DLQ (18 Pytest checks).
 - **[postgres-idempotent-etl-rls-lab](https://github.com/robsonblue07/postgres-idempotent-etl-rls-lab)** — Idempotent Python-to-PostgreSQL 16 pipeline enforcing `FORCE ROW LEVEL SECURITY` under restricted application roles (14 Pytest checks).
